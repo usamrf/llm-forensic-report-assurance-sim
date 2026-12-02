@@ -1,0 +1,1966 @@
+{
+ "params": {
+  "n_artifacts": [
+   80,
+   160
+  ],
+  "n_claims_mean": 50,
+  "n_claims_min": 20,
+  "claim_type_mix": {
+   "observation": 0.35,
+   "temporal": 0.3,
+   "attribution": 0.15,
+   "interpretation": 0.2
+  },
+  "p_err_factual": 0.1,
+  "p_err_interp": 0.3,
+  "err_mix": {
+   "observation": {
+    "FAB": 0.3,
+    "VAL": 0.45,
+    "CITE": 0.25
+   },
+   "temporal": {
+    "TIME": 0.6,
+    "FAB": 0.15,
+    "CITE": 0.25
+   },
+   "attribution": {
+    "ATTR": 0.6,
+    "FAB": 0.2,
+    "CITE": 0.2
+   },
+   "interpretation": {
+    "OVR": 1.0
+   }
+  },
+  "p_fab_dangling": 0.4,
+  "p_cite_dangling": 0.3,
+  "systematic_frac": 0.5,
+  "a2_grade_acc": 0.85,
+  "a2_false_flag": 0.06,
+  "a3_semantic_miss": 0.1,
+  "a3_false_conflict": 0.02,
+  "r_fact": 0.9,
+  "r_interp_struct": 0.7,
+  "p_wrong_alter": 0.03,
+  "p_fix_ok": 0.95,
+  "sample_unflagged": 0.1,
+  "proof_detect": {
+   "FAB": 0.55,
+   "VAL": 0.4,
+   "TIME": 0.3,
+   "ATTR": 0.4,
+   "CITE": 0.15,
+   "OVR": 0.35
+  },
+  "proof_fatigue_per_claim": 0.006,
+  "proof_fatigue_floor": 0.4,
+  "automation_bias": 0.8,
+  "xm_n_models": 3,
+  "xm_reproduce_arbitrary": 0.2,
+  "xm_disagree_correct_fact": 0.1,
+  "xm_disagree_correct_interp": 0.3,
+  "r_fact_focused": 0.85,
+  "r_interp_unstruct": 0.45,
+  "t_read": 0.25,
+  "t_decompose": 0.2,
+  "t_map": 0.5,
+  "t_review": 2.0,
+  "t_log": 1.0,
+  "t_review_xm": 1.5
+ },
+ "n_main": 2000,
+ "n_sweep": 600,
+ "seed": 20261202,
+ "main": {
+  "None": {
+   "recall": 0.0,
+   "recall_ci": [
+    0.0,
+    0.0
+   ],
+   "residual_per100": 14.367203910364257,
+   "residual_ci": [
+    14.1436482100821,
+    14.578268968065503
+   ],
+   "clean_reports": 0.001,
+   "decisions": 0.0,
+   "decisions_sd": 0.0,
+   "minutes": 0.0,
+   "minutes_sd": 0.0,
+   "wrong_alter": 0.0,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "Proofreading": {
+   "recall": 0.2292821507760532,
+   "recall_ci": [
+    0.22259867295469932,
+    0.23599850002041708
+   ],
+   "residual_per100": 11.073060497157819,
+   "residual_ci": [
+    10.883503383932721,
+    11.260201391711476
+   ],
+   "clean_reports": 0.0045,
+   "decisions": 1.743,
+   "decisions_sd": 1.2965149439940906,
+   "minutes": 16.042375,
+   "minutes_sd": 3.370976951771549,
+   "wrong_alter": 0.0,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.33225806451612905,
+     "ci": [
+      0.3099284610260023,
+      0.35272808534991523
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.2555205047318612,
+     "ci": [
+      0.23447274718933767,
+      0.2767217444021928
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.20306513409961685,
+     "ci": [
+      0.18496799222246724,
+      0.22234363725185052
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.27263157894736845,
+     "ci": [
+      0.2445162510764399,
+      0.30030993078212537
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.10941475826972011,
+     "ci": [
+      0.09581434998534666,
+      0.12300763932442327
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.23074459567654124,
+     "ci": [
+      0.22027566307389818,
+      0.24062556127371998
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "ID check": {
+   "recall": 0.0770509977827051,
+   "recall_ci": [
+    0.07300416398424239,
+    0.08124588868340138
+   ],
+   "residual_per100": 13.260196513723109,
+   "residual_ci": [
+    13.04648758604873,
+    13.46291241246747
+   ],
+   "clean_reports": 0.001,
+   "decisions": 0.644,
+   "decisions_sd": 0.7970345036446039,
+   "minutes": 1.288,
+   "minutes_sd": 1.5940690072892079,
+   "wrong_alter": 0.0,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.32741935483870965,
+     "ci": [
+      0.30497850502861823,
+      0.3492004082684266
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.2559796437659033,
+     "ci": [
+      0.23649563988516156,
+      0.2743374820175247
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.0,
+     "ci": [
+      0.0,
+      0.0
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "ID check + proofreading": {
+   "recall": 0.2829129711751663,
+   "recall_ci": [
+    0.2755832793051961,
+    0.29012051359838914
+   ],
+   "residual_per100": 10.302535564603637,
+   "residual_ci": [
+    10.105630270974661,
+    10.485411525101725
+   ],
+   "clean_reports": 0.0035,
+   "decisions": 2.2175,
+   "decisions_sd": 1.4608880004983271,
+   "minutes": 16.991375,
+   "minutes_sd": 3.6650998430295183,
+   "wrong_alter": 0.0,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.5467741935483871,
+     "ci": [
+      0.523962037663514,
+      0.5694684662644305
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.2694006309148265,
+     "ci": [
+      0.24763769305504374,
+      0.2911020776443908
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.18828680897646416,
+     "ci": [
+      0.1695372239800192,
+      0.2068794500803614
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.27263157894736845,
+     "ci": [
+      0.24321276334314015,
+      0.30150469922654977
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.3241730279898219,
+     "ci": [
+      0.3032197692822295,
+      0.34322288635696613
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.22401921537229783,
+     "ci": [
+      0.21437655680146903,
+      0.23476910327804482
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "Cross-model triage": {
+   "recall": 0.30861973392461195,
+   "recall_ci": [
+    0.30090340149072625,
+    0.31633036326988473
+   ],
+   "residual_per100": 9.933201262306996,
+   "residual_ci": [
+    9.745054477858945,
+    10.118127923552473
+   ],
+   "clean_reports": 0.007,
+   "decisions": 9.2445,
+   "decisions_sd": 3.0140868849454225,
+   "minutes": 13.86675,
+   "minutes_sd": 4.521130327418134,
+   "wrong_alter": 0.161,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.36989247311827955,
+     "ci": [
+      0.34849032802508384,
+      0.3921781640412819
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.4050473186119874,
+     "ci": [
+      0.38019524272521127,
+      0.4298211305879639
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.3968253968253968,
+     "ci": [
+      0.374509300011872,
+      0.41913227585237994
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.33473684210526317,
+     "ci": [
+      0.30495667954644656,
+      0.3642007007007007
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.3984732824427481,
+     "ci": [
+      0.3767829044672748,
+      0.42051993527753956
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.2078462770216173,
+     "ci": [
+      0.19775729884156126,
+      0.21759233122775723
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "Assurance workflow": {
+   "recall": 0.7355875831485588,
+   "recall_ci": [
+    0.7280015066410941,
+    0.7428335227329164
+   ],
+   "residual_per100": 3.7988671093368906,
+   "residual_ci": [
+    3.6779223125188327,
+    3.9152008731745482
+   ],
+   "clean_reports": 0.142,
+   "decisions": 19.7025,
+   "decisions_sd": 4.4386927974348485,
+   "minutes": 80.14784999999998,
+   "minutes_sd": 13.947493157463816,
+   "wrong_alter": 0.289,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.8010752688172043,
+     "ci": [
+      0.7831454071833286,
+      0.8191797571970607
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.7463722397476341,
+     "ci": [
+      0.7263554514702056,
+      0.7666903919380319
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.8133552271483306,
+     "ci": [
+      0.7955037515579854,
+      0.8305269028019344
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.7294736842105263,
+     "ci": [
+      0.7014587800753833,
+      0.7561283237239558
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.8045801526717558,
+     "ci": [
+      0.7869089172813488,
+      0.8228243877019281
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.6698158526821457,
+     "ci": [
+      0.6583288225043288,
+      0.6817223841633746
+     ],
+     "n": 6245
+    }
+   }
+  }
+ },
+ "ablations": {
+  "Full workflow": {
+   "recall": 0.7355875831485588,
+   "recall_ci": [
+    0.7280015066410941,
+    0.7428335227329164
+   ],
+   "residual_per100": 3.7988671093368906,
+   "residual_ci": [
+    3.6779223125188327,
+    3.9152008731745482
+   ],
+   "clean_reports": 0.142,
+   "decisions": 19.7025,
+   "decisions_sd": 4.4386927974348485,
+   "minutes": 80.14784999999998,
+   "minutes_sd": 13.947493157463816,
+   "wrong_alter": 0.289,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.8010752688172043,
+     "ci": [
+      0.7831454071833286,
+      0.8191797571970607
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.7463722397476341,
+     "ci": [
+      0.7263554514702056,
+      0.7666903919380319
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.8133552271483306,
+     "ci": [
+      0.7955037515579854,
+      0.8305269028019344
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.7294736842105263,
+     "ci": [
+      0.7014587800753833,
+      0.7561283237239558
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.8045801526717558,
+     "ci": [
+      0.7869089172813488,
+      0.8228243877019281
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.6698158526821457,
+     "ci": [
+      0.6583288225043288,
+      0.6817223841633746
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "without A3 (time checks)": {
+   "recall": 0.6820953436807096,
+   "recall_ci": [
+    0.6741932413560793,
+    0.6898244630431449
+   ],
+   "residual_per100": 4.567401021393516,
+   "residual_ci": [
+    4.436258418461181,
+    4.696419506278084
+   ],
+   "clean_reports": 0.1035,
+   "decisions": 19.0225,
+   "decisions_sd": 4.326776369307756,
+   "minutes": 78.36634999999998,
+   "minutes_sd": 13.64694517749302,
+   "wrong_alter": 0.2805,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.7779569892473118,
+     "ci": [
+      0.75887847578756,
+      0.7969598262757872
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.7482649842271294,
+     "ci": [
+      0.7267260897347334,
+      0.7698622665361715
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.421455938697318,
+     "ci": [
+      0.39932881200901876,
+      0.4453277412054129
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.7231578947368421,
+     "ci": [
+      0.695471638118148,
+      0.7511116086060776
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.7801526717557252,
+     "ci": [
+      0.7615363089840782,
+      0.7977095687142643
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.6759007205764612,
+     "ci": [
+      0.6637429758964607,
+      0.6874903135431568
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "without default interpretation flag": {
+   "recall": 0.4839246119733925,
+   "recall_ci": [
+    0.47555461224521256,
+    0.4922466788763453
+   ],
+   "residual_per100": 7.414560332898628,
+   "residual_ci": [
+    7.25578966663185,
+    7.5716639561392745
+   ],
+   "clean_reports": 0.0235,
+   "decisions": 11.8665,
+   "decisions_sd": 3.3677407486325306,
+   "minutes": 62.56585,
+   "minutes_sd": 11.244195781713337,
+   "wrong_alter": 0.101,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.7983870967741935,
+     "ci": [
+      0.7806415876361283,
+      0.8165977380428968
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.7167192429022082,
+     "ci": [
+      0.694355553275724,
+      0.74015558737527
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.8040503557744937,
+     "ci": [
+      0.7853162460257083,
+      0.8220636774870016
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.74,
+     "ci": [
+      0.7125733313530773,
+      0.7672085331330522
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.8030534351145038,
+     "ci": [
+      0.7853059641437898,
+      0.820873248105132
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.09815852682145716,
+     "ci": [
+      0.09106802410199745,
+      0.10595323563093534
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "without unflagged sampling": {
+   "recall": 0.7224916851441242,
+   "recall_ci": [
+    0.7146186489668854,
+    0.7300000816323009
+   ],
+   "residual_per100": 3.9870185463559347,
+   "residual_ci": [
+    3.8641229457320674,
+    4.102727099726119
+   ],
+   "clean_reports": 0.1435,
+   "decisions": 16.3275,
+   "decisions_sd": 4.003653799968224,
+   "minutes": 73.30185,
+   "minutes_sd": 12.966353056179676,
+   "wrong_alter": 0.336,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.8059139784946237,
+     "ci": [
+      0.7883913079401802,
+      0.8232075909538897
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.7135646687697161,
+     "ci": [
+      0.6903859078021632,
+      0.7356176953540037
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.8018609742747673,
+     "ci": [
+      0.78329615408819,
+      0.8198274827383221
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.7452631578947368,
+     "ci": [
+      0.7172939206475791,
+      0.7703406186825342
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.7745547073791349,
+     "ci": [
+      0.7559933200398804,
+      0.7928436798595887
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.6568454763811049,
+     "ci": [
+      0.644760324110308,
+      0.6689100105568211
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "A2 identifier resolution only": {
+   "recall": 0.5327743902439024,
+   "recall_ci": [
+    0.5243936622837506,
+    0.5409516857051466
+   ],
+   "residual_per100": 6.712725607510129,
+   "residual_ci": [
+    6.546766715092484,
+    6.867166587744263
+   ],
+   "clean_reports": 0.029,
+   "decisions": 16.136,
+   "decisions_sd": 3.9811435543069784,
+   "minutes": 71.48085,
+   "minutes_sd": 12.610963812393562,
+   "wrong_alter": 0.2275,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.48870967741935484,
+     "ci": [
+      0.46637317228226316,
+      0.5118333947904303
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.08454258675078864,
+     "ci": [
+      0.0712448459352538,
+      0.0979778451323358
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.7608100711548987,
+     "ci": [
+      0.7406013454467162,
+      0.7792512580572724
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.08526315789473685,
+     "ci": [
+      0.06870933862025788,
+      0.10250892614960502
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.5190839694656488,
+     "ci": [
+      0.4968248897002891,
+      0.5397391502262849
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.6653322658126501,
+     "ci": [
+      0.6535307727859069,
+      0.6768553501874149
+     ],
+     "n": 6245
+    }
+   }
+  },
+  "without evidence-first review": {
+   "recall": 0.5797533259423503,
+   "recall_ci": [
+    0.5718941405937071,
+    0.5872664211083484
+   ],
+   "residual_per100": 6.037769658838638,
+   "residual_ci": [
+    5.900911576514636,
+    6.183616262560341
+   ],
+   "clean_reports": 0.0465,
+   "decisions": 19.7285,
+   "decisions_sd": 4.355431982019694,
+   "minutes": 79.00084999999997,
+   "minutes_sd": 13.499245322517107,
+   "wrong_alter": 0.2675,
+   "injected_per_report": 7.216,
+   "claims_per_report": 50.2255,
+   "by_type": {
+    "FAB": {
+     "recall": 0.6236559139784946,
+     "ci": [
+      0.6006381071709466,
+      0.6446431311178619
+     ],
+     "n": 1860
+    },
+    "VAL": {
+     "recall": 0.5823343848580441,
+     "ci": [
+      0.5593718392742207,
+      0.6063702664123694
+     ],
+     "n": 1585
+    },
+    "TIME": {
+     "recall": 0.6496989600437876,
+     "ci": [
+      0.6292723100690658,
+      0.6714794884215278
+     ],
+     "n": 1827
+    },
+    "ATTR": {
+     "recall": 0.5873684210526315,
+     "ci": [
+      0.5564647433469612,
+      0.618897305292987
+     ],
+     "n": 950
+    },
+    "CITE": {
+     "recall": 0.6498727735368957,
+     "ci": [
+      0.6289643748533786,
+      0.6703038016816795
+     ],
+     "n": 1965
+    },
+    "OVR": {
+     "recall": 0.522337870296237,
+     "ci": [
+      0.5103123165142195,
+      0.53393367702907
+     ],
+     "n": 6245
+    }
+   }
+  }
+ },
+ "sweeps": {
+  "systematic_frac": {
+   "0.0": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.6235431235431236,
+     "residual_per100": 5.347150945270338,
+     "minutes": 18.8575,
+     "decisions": 12.571666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "0.2": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.503030303030303,
+     "residual_per100": 7.05890143363242,
+     "minutes": 16.6375,
+     "decisions": 11.091666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "0.4": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3822843822843823,
+     "residual_per100": 8.77396285137238,
+     "minutes": 14.7525,
+     "decisions": 9.835
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "0.5": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "0.6": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.2526806526806527,
+     "residual_per100": 10.614839585471643,
+     "minutes": 12.5275,
+     "decisions": 8.351666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "0.8": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.1337995337995338,
+     "residual_per100": 12.30341356818859,
+     "minutes": 10.4825,
+     "decisions": 6.988333333333333
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "1.0": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.0,
+     "residual_per100": 14.203887031089627,
+     "minutes": 8.4575,
+     "decisions": 5.638333333333334
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   }
+  },
+  "r_fact": {
+   "0.5": {
+    "Proofreading": {
+     "recall": 0.12191142191142192,
+     "residual_per100": 12.472270966460286,
+     "minutes": 14.387916666666667,
+     "decisions": 0.9016666666666666
+    },
+    "ID check + proofreading": {
+     "recall": 0.17226107226107226,
+     "residual_per100": 11.757110220838989,
+     "minutes": 15.844583333333333,
+     "decisions": 1.63
+    },
+    "Cross-model triage": {
+     "recall": 0.17552447552447553,
+     "residual_per100": 11.71075720954872,
+     "minutes": 13.785,
+     "decisions": 9.19
+    },
+    "Assurance workflow": {
+     "recall": 0.3993006993006993,
+     "residual_per100": 8.532265006787405,
+     "minutes": 77.83183333333334,
+     "decisions": 19.805
+    }
+   },
+   "0.6": {
+    "Proofreading": {
+     "recall": 0.14825174825174825,
+     "residual_per100": 12.098135946760255,
+     "minutes": 14.774583333333334,
+     "decisions": 1.095
+    },
+    "ID check + proofreading": {
+     "recall": 0.20279720279720279,
+     "residual_per100": 11.323378472337184,
+     "minutes": 16.194583333333334,
+     "decisions": 1.805
+    },
+    "Cross-model triage": {
+     "recall": 0.2114219114219114,
+     "residual_per100": 11.200874085355759,
+     "minutes": 13.7975,
+     "decisions": 9.198333333333334
+    },
+    "Assurance workflow": {
+     "recall": 0.48787878787878786,
+     "residual_per100": 7.274111843194385,
+     "minutes": 78.55016666666667,
+     "decisions": 19.825
+    }
+   },
+   "0.7": {
+    "Proofreading": {
+     "recall": 0.1780885780885781,
+     "residual_per100": 11.67433698639208,
+     "minutes": 15.234583333333333,
+     "decisions": 1.325
+    },
+    "ID check + proofreading": {
+     "recall": 0.22843822843822845,
+     "residual_per100": 10.959176240770784,
+     "minutes": 16.434583333333332,
+     "decisions": 1.925
+    },
+    "Cross-model triage": {
+     "recall": 0.24731934731934732,
+     "residual_per100": 10.690990961162798,
+     "minutes": 13.7725,
+     "decisions": 9.181666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.5736596736596736,
+     "residual_per100": 6.05568983213588,
+     "minutes": 79.15683333333332,
+     "decisions": 19.808333333333334
+    }
+   },
+   "0.8": {
+    "Proofreading": {
+     "recall": 0.20233100233100232,
+     "residual_per100": 11.330000331092938,
+     "minutes": 15.61125,
+     "decisions": 1.5133333333333334
+    },
+    "ID check + proofreading": {
+     "recall": 0.2564102564102564,
+     "residual_per100": 10.561864715425619,
+     "minutes": 16.714583333333334,
+     "decisions": 2.065
+    },
+    "Cross-model triage": {
+     "recall": 0.282983682983683,
+     "residual_per100": 10.184418766347713,
+     "minutes": 13.7175,
+     "decisions": 9.145
+    },
+    "Assurance workflow": {
+     "recall": 0.654079254079254,
+     "residual_per100": 4.913419196768533,
+     "minutes": 79.78516666666667,
+     "decisions": 19.823333333333334
+    }
+   },
+   "0.9": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "1.0": {
+    "Proofreading": {
+     "recall": 0.25594405594405595,
+     "residual_per100": 10.568486574181373,
+     "minutes": 16.414583333333333,
+     "decisions": 1.915
+    },
+    "ID check + proofreading": {
+     "recall": 0.3184149184149184,
+     "residual_per100": 9.681157500910505,
+     "minutes": 17.37125,
+     "decisions": 2.3933333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.35011655011655013,
+     "residual_per100": 9.23087110551932,
+     "minutes": 13.685,
+     "decisions": 9.123333333333333
+    },
+    "Assurance workflow": {
+     "recall": 0.8179487179487179,
+     "residual_per100": 2.585835844121445,
+     "minutes": 81.05016666666667,
+     "decisions": 19.833333333333332
+    }
+   }
+  },
+  "a2_grade_acc": {
+   "0.5": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.6552447552447552,
+     "residual_per100": 4.896864549879151,
+     "minutes": 78.34183333333333,
+     "decisions": 19.09
+    }
+   },
+   "0.6": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.679020979020979,
+     "residual_per100": 4.5591497533357614,
+     "minutes": 78.93016666666666,
+     "decisions": 19.293333333333333
+    }
+   },
+   "0.7": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.696969696969697,
+     "residual_per100": 4.3042081912392804,
+     "minutes": 79.45683333333334,
+     "decisions": 19.493333333333332
+    }
+   },
+   "0.8": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.7254079254079254,
+     "residual_per100": 3.9002748071383637,
+     "minutes": 80.1185,
+     "decisions": 19.725
+    }
+   },
+   "0.85": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "0.9": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.7466200466200467,
+     "residual_per100": 3.598980233751614,
+     "minutes": 80.75183333333334,
+     "decisions": 19.956666666666667
+    }
+   },
+   "1.0": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.7734265734265734,
+     "residual_per100": 3.2182233552958315,
+     "minutes": 81.39516666666667,
+     "decisions": 20.175
+    }
+   }
+  },
+  "n_claims_mean": {
+   "20": {
+    "Proofreading": {
+     "recall": 0.2523860021208908,
+     "residual_per100": 10.707776427703523,
+     "minutes": 7.1433333333333335,
+     "decisions": 0.8283333333333334
+    },
+    "ID check + proofreading": {
+     "recall": 0.3006362672322375,
+     "residual_per100": 10.016707168894289,
+     "minutes": 7.573333333333333,
+     "decisions": 1.0433333333333332
+    },
+    "Cross-model triage": {
+     "recall": 0.323966065747614,
+     "residual_per100": 9.682563791008505,
+     "minutes": 6.0525,
+     "decisions": 4.035
+    },
+    "Assurance workflow": {
+     "recall": 0.7407211028632026,
+     "residual_per100": 3.7135479951397325,
+     "minutes": 34.98433333333333,
+     "decisions": 8.588333333333333
+    }
+   },
+   "40": {
+    "Proofreading": {
+     "recall": 0.23041071948732886,
+     "residual_per100": 10.941317762040834,
+     "minutes": 12.83125,
+     "decisions": 1.385
+    },
+    "ID check + proofreading": {
+     "recall": 0.2994465482085639,
+     "residual_per100": 9.95982937839069,
+     "minutes": 13.784583333333334,
+     "decisions": 1.8616666666666666
+    },
+    "Cross-model triage": {
+     "recall": 0.3137197786192834,
+     "residual_per100": 9.756905619745725,
+     "minutes": 10.9275,
+     "decisions": 7.285
+    },
+    "Assurance workflow": {
+     "recall": 0.7486163705214098,
+     "residual_per100": 3.5739429328695076,
+     "minutes": 64.54316666666665,
+     "decisions": 15.94
+    }
+   },
+   "60": {
+    "Proofreading": {
+     "recall": 0.21774824081313526,
+     "residual_per100": 11.043655830895744,
+     "minutes": 18.999166666666667,
+     "decisions": 1.95
+    },
+    "ID check + proofreading": {
+     "recall": 0.27834245504300237,
+     "residual_per100": 10.188200231800872,
+     "minutes": 20.2725,
+     "decisions": 2.5866666666666664
+    },
+    "Cross-model triage": {
+     "recall": 0.3033620015637217,
+     "residual_per100": 9.834979855400409,
+     "minutes": 16.4875,
+     "decisions": 10.991666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.7400312744331509,
+     "residual_per100": 3.670180473536067,
+     "minutes": 96.07933333333332,
+     "decisions": 23.585
+    }
+   },
+   "80": {
+    "Proofreading": {
+     "recall": 0.19988075719183188,
+     "residual_per100": 11.11433185639157,
+     "minutes": 24.800833333333333,
+     "decisions": 2.3383333333333334
+    },
+    "ID check + proofreading": {
+     "recall": 0.267551050827247,
+     "residual_per100": 10.1743343409665,
+     "minutes": 26.650833333333335,
+     "decisions": 3.263333333333333
+    },
+    "Cross-model triage": {
+     "recall": 0.308987926665673,
+     "residual_per100": 9.59874114870181,
+     "minutes": 21.655,
+     "decisions": 14.436666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.7336413772544343,
+     "residual_per100": 3.6999461675431693,
+     "minutes": 128.06933333333333,
+     "decisions": 31.545
+    }
+   },
+   "120": {
+    "Proofreading": {
+     "recall": 0.17618861279593034,
+     "residual_per100": 11.659397715472481,
+     "minutes": 36.400416666666665,
+     "decisions": 3.1533333333333333
+    },
+    "ID check + proofreading": {
+     "recall": 0.23733124633144198,
+     "residual_per100": 10.79404638283143,
+     "minutes": 38.970416666666665,
+     "decisions": 4.4383333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3113872040696537,
+     "residual_per100": 9.745932848736587,
+     "minutes": 33.0025,
+     "decisions": 22.001666666666665
+    },
+    "Assurance workflow": {
+     "recall": 0.7287223635296419,
+     "residual_per100": 3.8393907926618205,
+     "minutes": 192.06249999999997,
+     "decisions": 47.36
+    }
+   },
+   "160": {
+    "Proofreading": {
+     "recall": 0.1577987008247573,
+     "residual_per100": 11.984586942523006,
+     "minutes": 47.670833333333334,
+     "decisions": 3.776666666666667
+    },
+    "ID check + proofreading": {
+     "recall": 0.22129771549521932,
+     "residual_per100": 11.080991254855528,
+     "minutes": 51.18083333333333,
+     "decisions": 5.531666666666666
+    },
+    "Cross-model triage": {
+     "recall": 0.31114517188526386,
+     "residual_per100": 9.802455287592696,
+     "minutes": 44.095,
+     "decisions": 29.39666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.7372454565360193,
+     "residual_per100": 3.739016638624042,
+     "minutes": 255.7806666666666,
+     "decisions": 62.88166666666667
+    }
+   },
+   "200": {
+    "Proofreading": {
+     "recall": 0.14697810218978102,
+     "residual_per100": 12.122318575992697,
+     "minutes": 58.967083333333335,
+     "decisions": 4.378333333333333
+    },
+    "ID check + proofreading": {
+     "recall": 0.2098102189781022,
+     "residual_per100": 11.229409568067714,
+     "minutes": 63.41041666666667,
+     "decisions": 6.6
+    },
+    "Cross-model triage": {
+     "recall": 0.312,
+     "residual_per100": 9.77718766856147,
+     "minutes": 54.86,
+     "decisions": 36.57333333333333
+    },
+    "Assurance workflow": {
+     "recall": 0.7342481751824818,
+     "residual_per100": 3.776606779801668,
+     "minutes": 319.86583333333334,
+     "decisions": 78.58666666666667
+    }
+   }
+  },
+  "p_err_factual": {
+   "0.02": {
+    "Proofreading": {
+     "recall": 0.22653989251756923,
+     "residual_per100": 6.194748866006688,
+     "minutes": 14.50125,
+     "decisions": 0.9583333333333334
+    },
+    "ID check + proofreading": {
+     "recall": 0.2513435303844564,
+     "residual_per100": 5.996093103334106,
+     "minutes": 14.75125,
+     "decisions": 1.0833333333333333
+    },
+    "Cross-model triage": {
+     "recall": 0.24059528730880528,
+     "residual_per100": 6.082177267158891,
+     "minutes": 11.7375,
+     "decisions": 7.825
+    },
+    "Assurance workflow": {
+     "recall": 0.70111616370401,
+     "residual_per100": 2.3938019402046153,
+     "minutes": 72.99683333333333,
+     "decisions": 17.401666666666667
+    }
+   },
+   "0.05": {
+    "Proofreading": {
+     "recall": 0.2305205302295506,
+     "residual_per100": 7.88001191934576,
+     "minutes": 15.067916666666667,
+     "decisions": 1.2416666666666667
+    },
+    "ID check + proofreading": {
+     "recall": 0.27578402845134176,
+     "residual_per100": 7.416481806443069,
+     "minutes": 15.61125,
+     "decisions": 1.5133333333333334
+    },
+    "Cross-model triage": {
+     "recall": 0.2922728742321371,
+     "residual_per100": 7.247624408171374,
+     "minutes": 12.5175,
+     "decisions": 8.345
+    },
+    "Assurance workflow": {
+     "recall": 0.7148399612027158,
+     "residual_per100": 2.9202397112869583,
+     "minutes": 75.65683333333332,
+     "decisions": 18.278333333333332
+    }
+   },
+   "0.1": {
+    "Proofreading": {
+     "recall": 0.22727272727272727,
+     "residual_per100": 10.975730887660166,
+     "minutes": 15.984583333333333,
+     "decisions": 1.7
+    },
+    "ID check + proofreading": {
+     "recall": 0.2909090909090909,
+     "residual_per100": 10.071847167499918,
+     "minutes": 17.08125,
+     "decisions": 2.2483333333333335
+    },
+    "Cross-model triage": {
+     "recall": 0.3163170163170163,
+     "residual_per100": 9.710955865311393,
+     "minutes": 13.6825,
+     "decisions": 9.121666666666666
+    },
+    "Assurance workflow": {
+     "recall": 0.7333333333333333,
+     "residual_per100": 3.787703208290567,
+     "minutes": 80.47516666666667,
+     "decisions": 19.866666666666667
+    }
+   },
+   "0.15": {
+    "Proofreading": {
+     "recall": 0.22561968518183462,
+     "residual_per100": 14.170777737310862,
+     "minutes": 16.924583333333334,
+     "decisions": 2.17
+    },
+    "ID check + proofreading": {
+     "recall": 0.2994391170616971,
+     "residual_per100": 12.819918551137304,
+     "minutes": 18.63125,
+     "decisions": 3.0233333333333334
+    },
+    "Cross-model triage": {
+     "recall": 0.34159580242446175,
+     "residual_per100": 12.04847200609211,
+     "minutes": 14.885,
+     "decisions": 9.923333333333334
+    },
+    "Assurance workflow": {
+     "recall": 0.7459743079428262,
+     "residual_per100": 4.648544846538424,
+     "minutes": 85.37683333333334,
+     "decisions": 21.465
+    }
+   },
+   "0.2": {
+    "Proofreading": {
+     "recall": 0.2288097720840161,
+     "residual_per100": 17.140681389265968,
+     "minutes": 17.914583333333333,
+     "decisions": 2.665
+    },
+    "ID check + proofreading": {
+     "recall": 0.3010576493371071,
+     "residual_per100": 15.534880640995928,
+     "minutes": 19.98125,
+     "decisions": 3.6983333333333333
+    },
+    "Cross-model triage": {
+     "recall": 0.340086399523313,
+     "residual_per100": 14.667417143992319,
+     "minutes": 16.1225,
+     "decisions": 10.748333333333333
+    },
+    "Assurance workflow": {
+     "recall": 0.7515268881275138,
+     "residual_per100": 5.522630202297785,
+     "minutes": 90.0085,
+     "decisions": 22.955
+    }
+   },
+   "0.3": {
+    "Proofreading": {
+     "recall": 0.2272273382891379,
+     "residual_per100": 23.060623116908918,
+     "minutes": 19.734583333333333,
+     "decisions": 3.575
+    },
+    "ID check + proofreading": {
+     "recall": 0.3078886053478309,
+     "residual_per100": 20.653577459192796,
+     "minutes": 22.807916666666667,
+     "decisions": 5.111666666666666
+    },
+    "Cross-model triage": {
+     "recall": 0.3553755686231,
+     "residual_per100": 19.23649968546171,
+     "minutes": 18.325,
+     "decisions": 12.216666666666667
+    },
+    "Assurance workflow": {
+     "recall": 0.7685565294574503,
+     "residual_per100": 6.906598682250108,
+     "minutes": 99.08516666666667,
+     "decisions": 25.85
+    }
+   }
+  }
+ },
+ "replication": [
+  {
+   "Assurance workflow": {
+    "recall": 0.7262016965127238,
+    "residual_per100": 3.887067638991102,
+    "minutes": 79.14299999999999,
+    "decisions": 19.413333333333334
+   },
+   "ID check + proofreading": {
+    "recall": 0.30207351555136663,
+    "residual_per100": 9.908342811266476,
+    "minutes": 17.0225,
+    "decisions": 2.283333333333333
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7304266291608064,
+    "residual_per100": 3.879106793496593,
+    "minutes": 78.58699999999999,
+    "decisions": 19.25
+   },
+   "ID check + proofreading": {
+    "recall": 0.2841068917018284,
+    "residual_per100": 10.301558388990083,
+    "minutes": 16.719166666666666,
+    "decisions": 2.183333333333333
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7529356505401597,
+    "residual_per100": 3.512051812779595,
+    "minutes": 79.77300000000001,
+    "decisions": 19.626666666666665
+   },
+   "ID check + proofreading": {
+    "recall": 0.3006106153123532,
+    "residual_per100": 9.941910930092808,
+    "minutes": 17.174166666666668,
+    "decisions": 2.3466666666666667
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7290569650550502,
+    "residual_per100": 3.750579815784242,
+    "minutes": 78.91566666666665,
+    "decisions": 19.153333333333332
+   },
+   "ID check + proofreading": {
+    "recall": 0.28769746290090953,
+    "residual_per100": 9.860181565171294,
+    "minutes": 16.875833333333333,
+    "decisions": 2.15
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7292452830188679,
+    "residual_per100": 3.8152210036556995,
+    "minutes": 79.47166666666666,
+    "decisions": 19.483333333333334
+   },
+   "ID check + proofreading": {
+    "recall": 0.2962264150943396,
+    "residual_per100": 9.916915918909936,
+    "minutes": 17.0375,
+    "decisions": 2.25
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7236398651901781,
+    "residual_per100": 3.8397217205164225,
+    "minutes": 78.66766666666666,
+    "decisions": 19.253333333333334
+   },
+   "ID check + proofreading": {
+    "recall": 0.28695233509870005,
+    "residual_per100": 9.907017191785403,
+    "minutes": 16.7575,
+    "decisions": 2.15
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7244488977955912,
+    "residual_per100": 3.627968337730871,
+    "minutes": 79.11,
+    "decisions": 19.323333333333334
+   },
+   "ID check + proofreading": {
+    "recall": 0.28406813627254507,
+    "residual_per100": 9.426121372031663,
+    "minutes": 16.773333333333333,
+    "decisions": 2.07
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7367928938756428,
+    "residual_per100": 3.7874201143625967,
+    "minutes": 79.045,
+    "decisions": 19.393333333333334
+   },
+   "ID check + proofreading": {
+    "recall": 0.2776998597475456,
+    "residual_per100": 10.393541876892028,
+    "minutes": 16.680833333333332,
+    "decisions": 2.1466666666666665
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.75,
+    "residual_per100": 3.4475792875900613,
+    "minutes": 78.96566666666666,
+    "decisions": 19.476666666666667
+   },
+   "ID check + proofreading": {
+    "recall": 0.2841796875,
+    "residual_per100": 9.87138913204498,
+    "minutes": 16.635833333333334,
+    "decisions": 2.13
+   }
+  },
+  {
+   "Assurance workflow": {
+    "recall": 0.7244248653940284,
+    "residual_per100": 3.782331205911992,
+    "minutes": 78.56166666666667,
+    "decisions": 19.296666666666667
+   },
+   "ID check + proofreading": {
+    "recall": 0.2799804209495839,
+    "residual_per100": 9.882431978501847,
+    "minutes": 16.5175,
+    "decisions": 2.0566666666666666
+   }
+  }
+ ],
+ "example_errors": [
+  {
+   "cid": "C16",
+   "type": "interpretation",
+   "cited": "T-0207",
+   "err": "OVR",
+   "systematic": true,
+   "cited_resolves": true
+  },
+  {
+   "cid": "C31",
+   "type": "temporal",
+   "cited": "T-0137",
+   "err": "FAB",
+   "systematic": false,
+   "cited_resolves": true
+  },
+  {
+   "cid": "C46",
+   "type": "attribution",
+   "cited": "T-0172",
+   "err": "ATTR",
+   "systematic": false,
+   "cited_resolves": true
+  },
+  {
+   "cid": "C48",
+   "type": "interpretation",
+   "cited": "T-0152",
+   "err": "OVR",
+   "systematic": false,
+   "cited_resolves": true
+  }
+ ]
+}
