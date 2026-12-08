@@ -1,0 +1,12 @@
+{
+  "title": "LLM Forensic Report Assurance Simulation: Monte Carlo evaluation of a claim-level assurance workflow for LLM-assisted digital forensic reports",
+  "description": "First public release of the simulation code accompanying the manuscript \"Verifying LLM-Assisted Digital Forensic Reports: A Critical Review and Proposed Assurance Workflow\". Contents: seeded Monte Carlo simulation code (synthetic forensic cases with six injected LLM error types; comparison of the claim-level assurance workflow with proofreading, identifier checking and cross-model triage; ablations; sensitivity analysis; seed replication), pinned dependencies, and all reference outputs (3 figures, LaTeX tables, results.json) exactly matching the numbers reported in Section 7 of the manuscript. Main seed 20261202; every reported number is reproducible from this code. All data are synthetic. Simulation code developed by Majid Alshammari. The accompanying manuscript is authored by Faisal A. Al-Qadda and Abdulaziz Y. Alhumaidi, supervised by Albandari F. Alsumayt.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {"name": "Alshammari, Majid"}
+  ],
+  "keywords": ["digital forensics", "large language models", "forensic reporting", "hallucination", "human-in-the-loop verification", "Monte Carlo simulation"],
+  "access_right": "open",
+  "version": "1.0.0"
+}
