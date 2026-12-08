@@ -1,5 +1,7 @@
 # Simulation of a claim-level assurance workflow for LLM-assisted forensic reports
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24974393.svg)](https://doi.org/10.5281/zenodo.24974393)
+
 Code and results for the simulation study (Section 7) of *Verifying LLM-Assisted Digital Forensic
 Reports: A Critical Review and Proposed Assurance Workflow*.
 
