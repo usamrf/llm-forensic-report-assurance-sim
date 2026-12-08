@@ -4,9 +4,20 @@
   "upload_type": "software",
   "license": "MIT",
   "creators": [
-    {"name": "Alshammari, Majid"}
+    {
+      "name": "Alshammari, Majid",
+      "affiliation": "Department of Information Technology, College of Computers and Information Technology, Taif University, Taif, Saudi Arabia",
+      "orcid": "0000-0003-4517-7232"
+    }
   ],
-  "keywords": ["digital forensics", "large language models", "forensic reporting", "hallucination", "human-in-the-loop verification", "Monte Carlo simulation"],
+  "keywords": [
+    "digital forensics",
+    "large language models",
+    "forensic reporting",
+    "hallucination",
+    "human-in-the-loop verification",
+    "Monte Carlo simulation"
+  ],
   "access_right": "open",
   "version": "1.0.0"
 }
