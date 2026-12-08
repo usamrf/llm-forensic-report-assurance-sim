@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24974393.svg)](https://doi.org/10.5281/zenodo.24974393)
 
-Code and results for Section 7 ("Evaluating the Proposed Assurance Workflow: Experimental Design, Results, and Discussion") of *Verifying LLM-Assisted Digital Forensic
+Code and results for Section 7 ("Evaluation of the Proposed Assurance Workflow") of *Verifying LLM-Assisted Digital Forensic
 Reports: A Critical Review and Proposed Assurance Workflow*.
 
 The simulation seeds known errors into synthetic LLM-drafted forensic reports. It then measures how
